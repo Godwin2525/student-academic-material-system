@@ -1,0 +1,221 @@
+
+/* =========================================
+   ADMIN ANALYTICS
+========================================= */
+
+.analytics-section {
+    margin-top: 28px;
+}
+
+.analytics-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.analytics-section-heading h2 {
+    margin-bottom: 7px;
+}
+
+.analytics-section-heading p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.analytics-section-heading a {
+    color: #394fba;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.analytics-section-heading a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   MATERIAL SUMMARY
+========================================= */
+
+.analytics-material-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.analytics-material-summary > div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 19px;
+    background: #fff;
+    border: 1px solid #e1e5ed;
+    border-radius: 10px;
+}
+
+.analytics-material-summary span {
+    color: #777;
+    font-size: 13px;
+}
+
+.analytics-material-summary strong {
+    font-size: 25px;
+    color: #222;
+}
+
+
+/* =========================================
+   DOWNLOAD ACTIVITY CHART
+========================================= */
+
+.analytics-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 12px 0;
+}
+
+.analytics-bar-row {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr) 45px;
+    align-items: center;
+    gap: 14px;
+}
+
+.analytics-month {
+    color: #666;
+    font-size: 12px;
+}
+
+.analytics-bar-track {
+    width: 100%;
+    height: 13px;
+    background: #eef0f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.analytics-bar {
+    height: 100%;
+    min-width: 0;
+    background: #5067c3;
+    border-radius: 20px;
+}
+
+.analytics-bar-value {
+    text-align: right;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ANALYTICS TABLES
+========================================= */
+
+.analytics-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.analytics-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.analytics-table th {
+    padding: 14px 12px;
+    background: #f6f7fa;
+    color: #555;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.analytics-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+.analytics-table td strong,
+.analytics-table td small {
+    display: block;
+}
+
+.analytics-table td strong {
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.analytics-table td small {
+    color: #777;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.analytics-account-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #e7f6ec;
+    color: #176b3b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   EMPTY STATES
+========================================= */
+
+.analytics-empty {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    background: #fafbfc;
+    border: 1px dashed #cbd2df;
+    border-radius: 9px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .analytics-material-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .analytics-material-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .analytics-bar-row {
+        grid-template-columns: 75px minmax(0, 1fr) 35px;
+        gap: 8px;
+    }
+
+    .analytics-month {
+        font-size: 11px;
+    }
+
+}

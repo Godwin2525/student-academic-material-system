@@ -1,0 +1,29 @@
+# Private credentials
+/config/mail.local.php
+/config/database.local.php
+/config/database.local.php
+.env
+.env.*
+!.env.example
+
+# Private uploads and storage
+/private_storage/
+/uploads/
+
+# Logs
+*.log
+error_log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.# Local database exports
+/database/*.sql
+
+# Temporary test files
+/settings-integration-test.php
+
+# Old homepage backup
+/samms-homepage-index.php
+# Composer dependencies
+/vendor/

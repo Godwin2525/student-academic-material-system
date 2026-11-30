@@ -1,0 +1,276 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    color: #172033;
+    background: #f8fafc;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Authentication pages */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 18px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    color: #102a56;
+}
+
+.brand-logo {
+    display: block;
+    width: 45px;
+    height: 45px;
+    flex: 0 0 45px;
+    object-fit: contain;
+}
+
+.brand strong {
+    display: block;
+    font-size: 19px;
+}
+
+.brand small {
+    display: block;
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.auth-card h1 {
+    margin: 0 0 10px;
+    color: #102a56;
+    font-size: 26px;
+}
+
+.muted {
+    margin-bottom: 25px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.field {
+    margin-bottom: 17px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    min-height: 47px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.btn {
+    width: 100%;
+    min-height: 48px;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    background: #2563eb;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.auth-footer {
+    margin-top: 20px;
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+}
+
+.alert {
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.alert.error {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.alert.success {
+    color: #166534;
+    background: #dcfce7;
+}
+
+/* Dashboards */
+
+.dashboard-shell {
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.dashboard-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.dashboard-topbar h2 {
+    margin: 0;
+    color: #102a56;
+    font-size: 20px;
+}
+
+.dashboard-content {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.role-label {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    color: #1d4ed8;
+    background: #dbeafe;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.logout-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background: #dc2626;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 520px) {
+    .auth-card {
+        padding: 24px 20px;
+    }
+
+    .dashboard-shell {
+        padding: 12px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================
+   SAMMS AUTHENTICATION LOGO SIZING FIX
+   Used by login, registration and password pages.
+========================================= */
+.auth-card {
+    min-width: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.brand-logo {
+    display: block;
+    width: 48px;
+    height: 34px;
+    max-width: 48px;
+    max-height: 34px;
+    flex: 0 0 48px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.brand > div {
+    min-width: 0;
+}
+
+.brand strong {
+    line-height: 1.15;
+}
+
+.brand small {
+    line-height: 1.35;
+}
+
+@media (max-width: 480px) {
+    .brand {
+        gap: 9px;
+        margin-bottom: 22px;
+    }
+
+    .brand-logo {
+        width: 42px;
+        height: 30px;
+        max-width: 42px;
+        max-height: 30px;
+        flex-basis: 42px;
+    }
+}

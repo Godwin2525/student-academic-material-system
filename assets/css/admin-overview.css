@@ -1,0 +1,277 @@
+
+/* =========================================
+   SYSTEM OVERVIEW
+========================================= */
+
+.overview-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.overview-section-heading h2 {
+    margin-bottom: 7px;
+}
+
+.overview-section-heading p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.overview-section-heading a {
+    color: #394fba;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.overview-section-heading a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   OVERVIEW METRICS
+========================================= */
+
+.overview-metric-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.overview-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e1e5ed;
+    border-radius: 10px;
+}
+
+.overview-metric span {
+    color: #777;
+    font-size: 13px;
+}
+
+.overview-metric strong {
+    color: #222;
+    font-size: 27px;
+}
+
+
+/* =========================================
+   ACCOUNT SUMMARY
+========================================= */
+
+.overview-account-summary {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 17px;
+    padding: 15px 18px;
+    background: #f6f7fa;
+    border-radius: 8px;
+}
+
+.overview-account-summary span {
+    color: #666;
+    font-size: 13px;
+}
+
+.overview-account-summary strong {
+    color: #222;
+}
+
+
+/* =========================================
+   NOTES
+========================================= */
+
+.overview-note {
+    margin-top: 16px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   MONTHLY ACTIVITY CHARTS
+========================================= */
+
+.overview-chart-section {
+    margin-top: 25px;
+}
+
+.overview-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.overview-chart-row {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr) 45px;
+    align-items: center;
+    gap: 14px;
+}
+
+.overview-chart-row > span {
+    color: #666;
+    font-size: 12px;
+}
+
+.overview-chart-row > strong {
+    text-align: right;
+    font-size: 13px;
+}
+
+.overview-chart-track {
+    height: 13px;
+    width: 100%;
+    background: #eef0f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.overview-chart-bar {
+    height: 100%;
+    min-width: 0;
+    border-radius: 20px;
+}
+
+.user-chart-bar {
+    background: #5267c9;
+}
+
+.upload-chart-bar {
+    background: #25966a;
+}
+
+.download-chart-bar {
+    background: #b47d32;
+}
+
+
+/* =========================================
+   CATEGORY DISTRIBUTION
+========================================= */
+
+.overview-category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.overview-category-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 9px;
+}
+
+.overview-category-heading strong {
+    font-size: 13px;
+}
+
+.overview-category-heading span {
+    color: #777;
+    font-size: 12px;
+}
+
+.overview-category-track {
+    height: 12px;
+    width: 100%;
+    background: #eef0f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.overview-category-bar {
+    height: 100%;
+    background: #5267c9;
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   DATA TABLES
+========================================= */
+
+.overview-data-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.overview-data-table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.overview-data-table th {
+    padding: 14px 12px;
+    background: #f6f7fa;
+    color: #555;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.overview-data-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.overview-data-table td strong {
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .overview-metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .overview-metric-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .overview-account-summary {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .overview-chart-row {
+        grid-template-columns: 75px minmax(0, 1fr) 35px;
+        gap: 8px;
+    }
+
+    .overview-chart-row > span {
+        font-size: 11px;
+    }
+
+}
